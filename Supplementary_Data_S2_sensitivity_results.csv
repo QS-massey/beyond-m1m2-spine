@@ -1,0 +1,13 @@
+setting,K,fpr_cell,fpr_donor
+sd_donor=0.0,3,0.06,0.04
+sd_donor=0.0,8,0.044,0.042
+sd_donor=0.25,3,0.348,0.032
+sd_donor=0.25,8,0.352,0.053
+sd_donor=1.0,3,0.732,0.039
+sd_donor=1.0,8,0.749,0.041
+theta=0.5,3,0.422,0.033
+theta=0.5,8,0.434,0.045
+theta=10.0,3,0.639,0.029
+theta=10.0,8,0.64,0.044
+unequal cells (median 30),3,0.446,0.037
+unequal cells (median 30),8,0.571,0.058
